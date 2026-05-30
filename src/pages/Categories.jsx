@@ -64,7 +64,7 @@ const Categories = () => {
   return (
     <AdminLayout className="relative">
       <div className="py-6 flex flex-col gap-8">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center lg:justify-between">
           <div className="text-3xl font-bold">
             Categories
           </div>

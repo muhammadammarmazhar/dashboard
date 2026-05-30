@@ -111,9 +111,9 @@ const Home = () => {
                     <div className="text-3xl font-bold text-white">Good Afternoon, Super Admin!</div>
                     <div className="text-white text-xl">Here's what's happening with your site today.</div>
                 </div>
-                <div className="grid grid-cols-4 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     {stats.map((items, index) => (
-                        <div key={index} className="bg-white p-4 rounded-xl relative shadow-md">
+                        <div key={index} className="bg-white p-4 rounded-xl relative shadow-md ">
                             <div >
                                 <div className="text-[#667085] text-sm font-bold">{items.title}</div>
                                 <div className="text-3xl font-bold">{items.value}</div>
@@ -125,13 +125,13 @@ const Home = () => {
                         </div>
                     ))}
                 </div>
-                <div className="grid grid-cols-12 gap-4">
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
                     <div className="col-span-8 bg-white px-6 rounded-xl shadow-md">
                         <div className="flex justify-between items-center py-4 border-b border-gray-300">
                             <div className="font-bold text-xl">Recent Articles</div>
                             <div className="text-[#f03815] text-md cursor-pointer">View All</div>
                         </div>
-                        <table className="w-full">
+                        <table className="w-full overflow-x-auto">
                             <thead className="text-left border-b border-gray-50">
                                 <tr className="">
                                     <th className="py-4 pr-4">Article</th>
@@ -157,11 +157,11 @@ const Home = () => {
                             </tbody>
                         </table>
                     </div>
-                    <div className="col-span-4 bg-white rounded-xl shadow-md w-full px-5 py-6 flex flex-col">
+                    <div className="col-span-4 bg-white rounded-xl shadow-md px-5 py-6 flex flex-col w-full">
                         <div className="font-bold text-xl mb-4">Quick Actions</div>
                         <div className="flex flex-col gap-2 cursor-pointer ">
                             {actions.map((action, index) => (
-                                <a key={index} href={action.url} className={` flex items-center gap-2 border border-gray-200 py-5 px-4 rounded-lg cursor-pointer hover:bg-blue-50`}>
+                                <a key={index} href={action.url} className={` flex items-center gap-2 border border-gray-200 py-5 px-6 rounded-lg cursor-pointer hover:bg-blue-50`}>
                                     <div className={`w-8 h-8 ${action.bgColor} rounded-md flex items-center justify-center`}>
                                         {action.icon}
                                     </div>
